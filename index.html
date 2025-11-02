@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Edge - Your Preparation Partner</title>
+    <link rel="stylesheet" href="JEE_Tips_Page.html"></link>
+    <link rel="stylesheet" href="NEET_ips_Page.html"></link>
+    <link rel="stylesheet" href="UPSC_Tips_Page.html"></link>
+    
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box; 
+        }
+
+        body {
+            font-family: sans-serif;
+            background-color: #f4f7f6; 
+            color: #333;
+            line-height: 1.6;
+        }
+
+        
+        .header {
+            background-color: #ffffff;
+            padding: 1rem 2rem;
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky; 
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo {
+            width: 40px;
+            height: 40px;
+            object-fit: cover; 
+            object-position: 50% 0%; 
+            margin-right: 0.75rem;
+        }
+
+        .header h1 {
+            font-size: 1.8rem;
+            color: #4a90e2;
+        }
+
+        .navbar ul {
+            list-style-type: none; 
+            display: flex; 
+        }
+
+        .navbar li {
+            margin-left: 1.5rem;
+        }
+
+        .navbar a {
+            text-decoration: none; 
+            color: #555;
+            font-weight: 600; 
+            font-size: 1rem;
+        }
+
+        .navbar a:hover {
+            color: #4a90e2;
+        }
+
+        
+        .hero {
+            
+            
+            background-image: url('https://cdn.trendir.com/wp-content/uploads/2018/09/library-with-private-hideaway.jpg');
+            background-size: cover;
+            background-position: center;
+            color: #ffffff; 
+            min-height: 60vh; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            text-align: center; 
+            padding: 2rem; 
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            font-weight: 600;
+            font-style: italic;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+            max-width: 800px; 
+        }
+
+        .quote-author {
+            display: block; 
+            text-align: center; 
+            font-style: normal; 
+            font-size: 1.25rem; 
+            margin-top: 0.5rem; 
+        }
+
+        
+        .exam-links {
+            display: flex; 
+            justify-content: center; 
+            flex-wrap: wrap; 
+            gap: 1.5rem; 
+            padding: 2rem;
+        }
+
+        .exam-box {
+            background-color: #ffffff;
+            border: 2px solid #4a90e2;
+            border-radius: 8px; 
+            padding: 2rem;
+            width: 250px;
+            text-align: center;
+            text-decoration: none;
+            color: #333;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+           
+        }
+
+        .exam-box:hover {
+            box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+        }
+
+        .exam-box h3 {
+            color: #4a90e2;
+            font-size: 1.75rem;
+            margin-bottom: 0.5rem;
+        }
+
+        
+        .content-section {
+            max-width: 900px;
+            margin: 2rem auto; 
+            padding: 2rem;
+            background-color: #ffffff;
+            border-radius: 8px;
+            
+        }
+
+        .content-section h2 {
+            font-size: 2rem;
+            color: #4a90e2;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 0.5rem;
+        }
+
+        .content-section h3 {
+            font-size: 1.5rem;
+            color: #333;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .content-section ul {
+            list-style-position: inside;
+            padding-left: 0.5rem;
+        }
+
+        .content-section li {
+            margin-bottom: 0.5rem;
+        }
+
+        
+        
+        table {
+            width: 100%;
+            border-collapse: collapse; 
+            margin-top: 1rem;
+        }
+
+        th, td {
+            padding: 0.75rem;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+
+        thead {
+            background-color: #f4f7f6;
+        }
+
+        th {
+            font-weight: 700;
+        }
+
+        
+        .media-section img {
+            max-width: 100%;
+            height: 60vh; 
+            border-radius: 8px;
+            margin-top: 1rem;
+        }
+
+        
+        .footer {
+            background-color: #333;
+            color: #f4f7f6;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        .footer h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer p {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer a {
+            color: #4a90e2;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo-container">
+            <img src="https://cdn3.vectorstock.com/i/1000x1000/88/47/education-logo-template-learning-icons-vector-43898847.jpg" alt="Exam Edge Logo" class="logo">
+            <h1>Exam Edge</h1>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#tips">General Tips</a></li>
+                <li><a href="#timetable">Time Table</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p>"The future belongs to those who believe in the beauty of their dreams."
+                <span class="quote-author">- Eleanor Roosevelt</span>
+            </p>
+        </section>
+
+        <section class="exam-links">
+            <a href="JEE_Tips_Page.html" class="exam-box" target="_blank">
+                <h3>JEE</h3>
+                <p>Engineering Entrance</p>
+            </a>
+            <a href="NEET_ips_Page.html" class="exam-box" target="_blank">
+                <h3>NEET</h3>
+                <p>Medical Entrance</p>
+            </a>
+            <a href="UPSC_Tips_Page.html" class="exam-box" target="_blank">
+                <h3>UPSC</h3>
+                <p>Civil Services</p>
+            </a>
+        </section>
+
+        <section id="tips" class="content-section">
+            <h2>General Exam Prep Tips</h2>
+            <ul>
+                <li>Understand the syllabus thoroughly.</li>
+                <li>Create a realistic study schedule.</li>
+                <li>Practice previous years' question papers.</li>
+                <li>Take regular short breaks to avoid burnout.</li>
+            </ul>
+
+            <h3>Additional Study Methods</h3>
+            <ul>
+                <li>The Pomodoro Technique (25 min study, 5 min break).</li>
+                <li>Active Recall (testing yourself).</li>
+                <li>Spaced Repetition (reviewing topics at increasing intervals).</li>
+            </ul>
+        </section>
+
+        <section id="timetable" class="content-section">
+            <h2>Sample Study Time Table</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Monday</th>
+                            <th>Tuesday</th>
+                            <th>Wednesday</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>6:00 AM - 7:00 AM</td>
+                            <td>Revision</td>
+                            <td>Yoga/Exercise</td>
+                            <td>Revision</td>
+                        </tr>
+                        <tr>
+                            <td>9:00 AM - 11:00 AM</td>
+                            <td>Physics (Concepts)</td>
+                            <td>Chemistry (Organic)</td>
+                            <td>Maths (Practice)</td>
+                        </tr>
+                        <tr>
+                            <td>11:30 AM - 1:00 PM</td>
+                            <td>Physics (Problems)</td>
+                            <td>Chemistry (Inorganic)</td>
+                            <td>Maths (New Topic)</td>
+                        </tr>
+                        <tr>
+                            <td>4:00 PM - 6:00 PM</td>
+                            <td>Mock Test</td>
+                            <td>Biology (Botany)</td>
+                            <td>Current Affairs</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="content-section media-section">
+            <h2>Power Thought!</h2>
+            <img src="https://onlinestudentlife.com/wp-content/uploads/2023/11/Motivation-is-what-sets-you-in-motion-1024x538.png" alt="Motivational poster">
+            
+            </section>
+    </main>
+
+    <footer class="footer">
+        <h3>Contact Us</h3>
+        <p>Email: <a href="mailto:contact@examedge.com">contact@examedge.com</a></p>
+        <p>Phone: +91 123-456-7890</p>
+    </footer>
+
+</body>
+</html>
+
+
